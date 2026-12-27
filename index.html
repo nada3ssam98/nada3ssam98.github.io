@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nada Essam portfolio</title>
+<meta name="claude:search" content="Personal portfolio and online resume of Nada Essam, a frontend developer. Visitors read about Orderly, Fooj and other web projects, skills, experience and education, and find contact links. Calm white and sage green look with phone screens of an Arabic order management app.">
+<meta name="description" content="Nada Essam, frontend developer. Responsive web apps with Angular and TypeScript, in Arabic and English.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--sun:light-dark(#e6eee9,#20352c);--on:light-dark(#17261f,#edf4f0);--frame:light-dark(#17261f,#0b1410);--bg:light-dark(#fff,#131c18);--ink:light-dark(#17261f,#edf4f0);--soft:light-dark(#54655c,#a9bbb1);--line:light-dark(#d5dfd9,#33463d);--deep:light-dark(#234a3b,#1a2b24);--hot:light-dark(#2f6b54,#8fc7ae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6vw,68px)}h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:23px;line-height:1.2}
+p{margin:0;max-width:62ch}ul{margin:0;padding:0;list-style:none}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{display:block;width:100%;height:auto;border-radius:11.6%/5.4%}
+.band{padding:clamp(52px,7vw,96px) max(5vw,16px,calc((100vw - 1200px)/2))}
+.sun{background:var(--sun);color:var(--on)}
+.deep{background:var(--deep);color:#f3f8f5}
+
+header{padding-block:0!important;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:14px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.intro{display:grid;gap:20px;padding-block:32px 56px}
+.intro p{font-size:19px;max-width:42ch}
+.role{font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.acts a{display:flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;border:2px solid currentColor;font-weight:600;text-decoration:none}
+.acts a:first-child{background:light-dark(#234a3b,#cfe3d8);color:light-dark(#fff,#17261f);border-color:transparent}
+.acts a:hover{text-decoration:underline}
+figure{margin:0}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:18px;height:clamp(420px,50vw,620px)}
+.phones img{box-shadow:0 0 0 7px var(--frame)}
+.phones img:last-child{margin-top:72px}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.stack{display:grid;gap:18px}
+.meta{color:var(--soft);font-weight:500}
+.deep .meta{color:#bcd3c8}
+.rows li{padding:16px 0;border-top:1px solid var(--line)}
+.deep .rows li{border-color:#47705f}
+.rows b{display:block;font-weight:600}
+.orderly{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.orderly img{box-shadow:0 0 0 7px var(--frame)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px);margin-top:36px}
+.cols>div{display:grid;gap:8px;align-content:start;border-top:3px solid var(--ink);padding-top:16px}
+.time{margin-top:32px}
+.time li{display:grid;grid-template-columns:160px minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.time div{display:grid;gap:8px}
+.time span{font-weight:600;color:var(--hot)}
+.demo{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:600}.demo a{display:flex;align-items:center;min-height:44px}
+footer .stack{gap:22px}
+.links{font:600 clamp(20px,3vw,30px)/1.3 Gabarito,sans-serif;display:grid;gap:6px}
+.links a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:760px){
+.hero,.split,.orderly{grid-template-columns:minmax(0,1fr)}
+.intro{padding-block:16px 8px}.phones{height:380px}.orderly img{max-width:260px}
+}
+@media(max-width:560px){.cols,.time li{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band sun">
+<nav aria-label="Sections"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div class="intro">
+<h1>Nada Essam Abdelazeem</h1>
+<p class="role">Frontend developer</p>
+<p>I build responsive web apps with Angular and TypeScript, in Arabic and English, from shared components to complete screens.</p>
+<div class="acts"><a href="#contact">Contact me</a><a href="https://www.linkedin.com/in/nada-essam-749051178">LinkedIn</a></div>
+</div>
+<div class="phones">
+<img src="orders.png" width="624" height="1348" alt="Orderly orders list in Arabic, arranged along a delivery date timeline with one late order in red">
+<img src="details.png" width="624" height="1348" alt="Orderly order details in Arabic, showing customer, items and remaining payment">
+</div>
+</div>
+</header>
+
+<main>
+<section class="band" id="work">
+<div class="orderly">
+<img src="new-order.png" width="624" height="1348" alt="Orderly new order form in Arabic, on step two of four, adding a birthday cake">
+<div class="stack">
+<h2>Orderly, my own product</h2>
+<p class="meta">In development. Angular 21, TypeScript, Express 5, PostgreSQL, Prisma, OpenAPI</p>
+<p>Order management for small handmade businesses in Egypt. Owners take orders over WhatsApp and Instagram, then lose track of details, deposits and delivery dates. Orderly keeps them in one place and marks late orders clearly.</p>
+<ul class="rows">
+<li><b>Arabic first</b>Right-to-left is the source layout, and English is built from the same code.</li>
+<li><b>Contract first</b>The Angular API clients are generated from one OpenAPI file.</li>
+<li><b>Decisions on record</b>Architecture choices are written down, such as storing money as whole piastres.</li>
+<li><b>Where it stands</b>The orders list and order details screens are built on preview data. The API behind them is next.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band deep">
+<div class="split">
+<div class="stack">
+<h2>Frontend work at Microtec</h2>
+<p class="meta">2025 to present. Angular 17 and 19, Nx, Module Federation, PrimeNG, RxJS</p>
+<p>I build and maintain the interface of a large business platform made of many Angular apps, first in a multi-app workspace and now in an Nx monorepo of micro-frontends.</p>
+</div>
+<ul class="rows">
+<li><b>Forms</b>Reactive Forms with custom validation, and a keyboard Tab order that follows the screen.</li>
+<li><b>Shared components</b>Moved many screens onto shared section, table and button components, so they look and behave the same.</li>
+<li><b>Data-heavy screens</b>Tables and reports with advanced search, filters and expandable rows.</li>
+<li><b>API integration</b>REST APIs with RxJS, loading and error handling, and routes that follow user permissions.</li>
+</ul>
+</div>
+</section>
+
+<section class="band sun">
+<div class="split">
+<div class="stack">
+<h2>Fooj website</h2>
+<p><b>Angular 18, server-side rendering, PrimeNG, ngx-translate</b></p>
+</div>
+<p>I contributed to the public site and its admin app at Microtec, including the pages for adding horses and choosing their owners, list pagination, and the terms and conditions.</p>
+</div>
+</section>
+
+<section class="band">
+<h2>Earlier projects</h2>
+<div class="cols">
+<div><h3>Hieroglyphics translator</h3><p>Graduation project: a tourism mobile app that translates Egyptian hieroglyphics and saves monument descriptions.</p><p class="meta">Flutter, Python Flask, TensorFlow, Keras, CNNs</p></div>
+<div><h3>Freshcart</h3><p>An online shopping platform with dynamic routing, route guards and complex forms.</p><p class="meta">Angular, Angular Animations, Sass</p><p class="demo"><a href="https://nada3ssam98.github.io/freshcart-ecommerce-/">Open Freshcart</a></p></div>
+<div><h3>Recipe website</h3><p>A recipe app that keeps its data in Firebase, with guards, interceptors and a resolver.</p><p class="meta">Angular, HttpClient, Firebase</p></div>
+<div><h3>Bookmark manager and login page</h3><p>A bookmark manager with regular expression validation, and a responsive login interface.</p><p class="meta">HTML, CSS, JavaScript, Bootstrap</p><p class="demo"><a href="https://nada3ssam98.github.io/Bookmark-Project/">Open the bookmark manager</a><a href="https://nada3ssam98.github.io/login-system/">Open the login page</a></p></div>
+</div>
+</section>
+
+<section class="band deep" id="skills">
+<div class="split">
+<h2>Skills</h2>
+<ul class="rows">
+<li><b>Angular</b>Standalone components, Signals, Reactive Forms, RxJS, routing, lazy loading, guards, interceptors, dependency injection, change detection</li>
+<li><b>Web</b>TypeScript, JavaScript, HTML, CSS, Sass, Bootstrap 5, PrimeNG, jQuery, responsive design</li>
+<li><b>Tools</b>Git, GitHub, Nx, Firebase</li>
+</ul>
+</div>
+</section>
+
+<section class="band" id="experience">
+<h2>Experience and education</h2>
+<ul class="time">
+<li><span>2025 to present</span><div><h3>Frontend developer, Microtec International</h3><p>Business web apps and the Fooj website. I work with backend developers on API integration, and take part in code reviews and UI improvements.</p></div></li>
+<li><span>2016 to 2021</span><div><h3>B.Sc. in Computer Engineering</h3><p>Shoubra Faculty of Engineering, Benha University</p></div></li>
+<li><span>Courses</span><div><h3>Front-end training</h3><p>Front-End Developer Nanodegree (Udacity), Front End Track (Route Academy), Advanced Angular 17, Front End Course (Mahara Tech), JavaScript Bootcamp and CSS (Elzero Web School)</p></div></li>
+</ul>
+</section>
+</main>
+
+<footer class="band sun" id="contact">
+<div class="stack">
+<h2>Get in touch</h2>
+<div class="links">
+<span><a href="mailto:nadaessam054@gmail.com">nadaessam054@gmail.com</a></span>
+<span><a href="https://www.linkedin.com/in/nada-essam-749051178">linkedin.com/in/nada-essam-749051178</a></span>
+</div>
+</div>
+</footer>
+</body>
+</html>
